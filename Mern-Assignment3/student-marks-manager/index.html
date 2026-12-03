@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks Manager</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      max-width: 720px;
+      margin: 2.5rem auto;
+      padding: 0 1rem;
+    }
+    h1 {
+      color: #0f172a;
+      margin-bottom: 1rem;
+    }
+    pre {
+      background-color: #0f172a;
+      color: #e2e8f0;
+      padding: 1.25rem 1.5rem;
+      border-radius: 10px;
+      font-size: 1rem;
+      line-height: 1.65;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>Student Marks &amp; Results</h1>
+  <pre id="output"></pre>
+
+  <script>
+    const outputEl = document.getElementById("output");
+    const originalLog = console.log;
+
+    console.log = (...args) => {
+      originalLog(...args);
+      outputEl.textContent += args.join(" ") + "\n";
+    };
+  </script>
+  <script src="marks.js"></script>
+</body>
+</html>

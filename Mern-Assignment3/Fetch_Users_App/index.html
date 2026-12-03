@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Directory - Fetch API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>User Directory</h1>
+    <p>Fetch live user profiles from JSONPlaceholder API</p>
+  </header>
+
+  <main class="container">
+    <div class="controls">
+      <button type="button" id="fetch-users-btn" class="fetch-btn">
+        Fetch Users
+      </button>
+    </div>
+
+    <p id="status-message" class="status-message" aria-live="polite"></p>
+
+    <section id="users-container" class="users-grid" aria-label="User Cards"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
